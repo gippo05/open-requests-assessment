@@ -1,0 +1,21 @@
+# Generated CSV output
+*.csv
+
+# Dependencies
+node_modules/
+
+# Credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# Temporary and OS files
+*.tmp
+*.temp
+*.log
+*.swp
+*~
+.DS_Store
+Thumbs.db

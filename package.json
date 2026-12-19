@@ -1,0 +1,11 @@
+{
+  "name": "open-requests",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal JavaScript project for exporting open requests to CSV.",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  }
+}
